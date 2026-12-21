@@ -30,9 +30,9 @@
   },
   "homepage": "https://learn.openapis.org",
   "dependencies": {
-    "@hyperjump/json-schema": "^1.17.3",
+    "@hyperjump/json-schema": "^1.18.1",
     "prettier": "^3.8.0",
-    "vitest": "^4.0.17",
-    "yaml": "^2.8.2"
+    "vitest": "^4.1.11",
+    "yaml": "^2.9.1"
   }
 }
